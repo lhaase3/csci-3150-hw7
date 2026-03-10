@@ -1,0 +1,39 @@
+body {
+  font-family: "Open Sans Condensed", Arial, sans-serif;
+  margin: 24px;
+  background-color: #f5f7fb;
+}
+
+h1 {
+  color: #1a5ad7;
+  text-align: center;
+}
+
+h2 {
+  color: #0d3fa3;
+  border-bottom: 2px solid #1a5ad7;
+}
+
+p {
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+ul {
+  max-width: 720px;
+  background-color: white;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+a {
+  color: #c0392b;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 25px 0;
+}
